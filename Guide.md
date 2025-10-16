@@ -2,7 +2,7 @@
 
 # ETAPE1 : Cloner le projrt depuis Github 
 
-git clone https://github.com/Manuel-h3/PROJET_CARREFOUR.git
+git clone https://github.com/Manuel-h3/PROJET_CARREFOUR.git 
 cd PROJET_CARREFOUR
 
 # ETAPE  CREER UN FICHIER .env 
